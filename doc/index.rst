@@ -17,3 +17,5 @@ Welcome to the **Zephyr SDK for** |soc_name| documentation.
    components/index
    samples_tests_and_applications/index
    tools/index
+
+.. docs test: documentation change
